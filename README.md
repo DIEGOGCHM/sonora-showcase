@@ -5,7 +5,15 @@ Designed and developed by Diego Chávez.
 
 ![Sonora's expanded timeline and take editor with a synthetic session](media/take-editor.png)
 
-Sonora takes a video from a spotting plan to an editable sound session. It connects a native Windows interface built in Rust to the Perceptual Translation System (PTS), which uses CLAP to search a local sound library by description.
+Sonora takes a video from a spotting plan to an editable sound session. Its native Windows interface is built in Rust and uses PTS to find sounds for each cue.
+
+## What is PTS?
+
+The **Perceptual Translation System (PTS)** is a semantic search engine for local sound libraries. It uses CLAP to represent text descriptions and audio segments in the same space, then searches a FAISS index for the closest matches. Each result identifies the source file and a time range within it, so a cue such as “a heavy wooden door slowly opening” can match a specific passage in a longer recording.
+
+Sonora turns those ranked passages into editable takes on the timeline.
+
+[Read the PTS documentation](https://perceptual-translation-system-docs.vercel.app/)
 
 ## From spotting to sound edit
 
