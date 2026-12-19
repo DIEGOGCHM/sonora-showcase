@@ -9,9 +9,13 @@ Sonora takes a video from a spotting plan to an editable sound session. Its nati
 
 ## What is PTS?
 
-The **Perceptual Translation System (PTS)** is a semantic search engine for local sound libraries. It uses CLAP to represent text descriptions and audio segments in the same space, then searches a FAISS index for the closest matches. Each result identifies the source file and a time range within it, so a cue such as “a heavy wooden door slowly opening” can match a specific passage in a longer recording.
+The **Perceptual Translation System (PTS)** is a multimodal sound design system that runs locally. It translates images, video, and written direction into sound design suggestions, retrieves sound clips from a local library, and can synthesize new effects.
 
-Sonora turns those ranked passages into editable takes on the timeline.
+- **Image and video interpretation.** For still images, PTS uses CLIP to match the image against a visual vocabulary and turn those matches into sound descriptions. Written direction can guide the search alongside the image. For video, PTS analyzes windows of frames with a vision model to identify timed actions and changes in ambience, then turns those observations into sound queries.
+- **Library retrieval.** CLAP represents sound descriptions and audio segments in a shared space. PTS searches a FAISS index and returns ranked clips with a source file and a time range. A description such as “a heavy wooden door slowly opening” can therefore match a passage within a longer recording.
+- **Sound synthesis.** PTS can generate new sound effects locally from text prompts using Stable Audio Open.
+
+Sonora uses PTS's library retrieval. In Sonora, local cut detection or Codex handles the spotting, then PTS searches the library for each cue. Sonora brings the ranked passages into the timeline as editable takes.
 
 [Read the PTS documentation](https://perceptual-translation-system-docs.vercel.app/)
 
