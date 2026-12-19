@@ -26,6 +26,12 @@ Sonora uses PTS's library retrieval. In Sonora, local cut detection or Codex han
 3. **Edit the take.** Audition candidates, swap the entire cue, or drag across a take to use just that passage. The expanded timeline supports trimming, splitting, and moving cues. Edits between takes get equal-power crossfades of up to 10 ms.
 4. **Export the session.** Export a SoundCraft session with the video, cue sheet, consolidated cue audio, and a stereo reference mix. Alternate takes remain editable in the Sonora project.
 
+## Workflow demo
+
+[![Play the 23-second Sonora workflow demo](media/workflow-preview.jpg)](https://diegogchm.github.io/sonora-showcase/)
+
+The demo follows one cue from local spotting and PTS search through auditioning, swapping a take, and combining passages from Top 1, Top 2, and Top 3. The scene and sound library were created for this demonstration.
+
 ## Interface
 
 The interface draws on studio hardware. Physical-style transport buttons and rotary controls sit alongside digital displays for timecode, waveform, spectrum, and spectrogram. The screenshot shows a synthetic session built for this showcase.
